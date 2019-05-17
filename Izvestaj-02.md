@@ -2,4 +2,4 @@
 
 * Sledeće je na redu generisanje prepreka koje igrač treba da izbegava
 
-![Stanje programa posle drugog komita](https://github.com/MATF-RG18/RG114-endless-flight/blob/master/screenshots/screensgot2.gif?raw=true)
+![Stanje programa posle drugog komita](https://github.com/MATF-RG18/RG114-endless-flight/blob/master/screenshots/screenshot2.gif?raw=true)
