@@ -1,5 +1,6 @@
 ### Urađeno:
 * Implementirano ubrzavanje i usporavanje aviona
+* Animacije pri skretanju aviona
 * Kada je brzina povećana dobijaju se bonus bodovi 
 * Omogućen ispis trenutnog broja osvojenih bodova na ekranu
 * Ispravljene greške pri crtanju stabala
